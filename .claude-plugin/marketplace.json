@@ -1,0 +1,12 @@
+{
+  "name": "swarm-kit",
+  "owner": { "name": "virenkhandal" },
+  "metadata": { "description": "Idea-to-PR skills for Claude Code" },
+  "plugins": [
+    {
+      "name": "swarm-kit",
+      "source": "./",
+      "description": "Design mockup, spec, phased plan, multi-model execution, review panel, and a swarm orchestrator that chains them."
+    }
+  ]
+}

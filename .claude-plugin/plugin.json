@@ -1,0 +1,9 @@
+{
+  "name": "swarm-kit",
+  "version": "0.1.0",
+  "description": "Skills that carry a piece of work from idea to an open pull request: design mockup, spec, phased plan, sequential or parallel execution with a model per agent, an independent review panel, and a swarm orchestrator that chains them.",
+  "author": { "name": "virenkhandal" },
+  "homepage": "https://github.com/virenkhandal/swarm-kit",
+  "repository": "https://github.com/virenkhandal/swarm-kit",
+  "keywords": ["planning", "spec", "multi-agent", "code-review", "orchestration"]
+}
